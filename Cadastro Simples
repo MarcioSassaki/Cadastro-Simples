@@ -1,0 +1,21 @@
+#Boas vindas ao sistema
+print("Olá, bem vindo ao sistema de cadastro simples!")
+
+#Pede todas as informações para completar o cadastro
+nome = input('Qual o seu nome?')
+idade = input("Qual sua idade?")    
+cidade = input("Qual cidade você mora?")
+estado = input("Em qual estado a cidade esta localizada?")
+nascimento = input("Qual cidade voce nasceu?")
+
+#Exibe o resultado que o usuario digitou
+print(f"Seu nome é {nome}, voce tem {idade} anos, mora na cidade de {cidade}, dentro do estado de {estado} e nasceu na cidade de {nascimento}.")
+
+#Pede confirmação sobre os dados
+print("Os dados se confirmam? (sim / não)")
+
+#Verifica a resposta do usuario 
+if input().lower() == 'sim':
+    print("Cadastro concluido com sucesso!")
+else:
+    print("Cadastro cancelado, tente novamente mais tarde!")
